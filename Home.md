@@ -16,7 +16,7 @@ Tener instalada la aplicación Telegram.
 
 # ¿Cómo funciona?
 
-Acceder a Telegram y buscar el chatbot por su nombre (r2duoc) desde el smartphone, la aplicación de escritorio, o mediante el enlace [r2duoc](t.me/sisebutoBot)
+Acceder a Telegram y buscar el chatbot por su nombre (r2duoc) desde el smartphone, la aplicación de escritorio, o mediante el enlace [r2duoc](https://t.me/sisebutoBot)
 
 Una vez seleccionado el chatbot, iniciar una conversación privada a base de comandos para solicitar la información.
 
