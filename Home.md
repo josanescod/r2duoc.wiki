@@ -8,7 +8,7 @@ Es un chatbot para Telegram programado con la libreria telegraf.js.
 
 Su principal función es acceder a los grupos de Telegram y Whatsapp de las asignaturas del grado de Ingeniería informática de la UOC. 
 
-Opcionalmente también, se puede acceder al plan de estudios, itinerarios, repositorios de materiales etc...
+Opcionalmente también, se puede acceder al plan de estudios, itinerarios, repositorios de materiales etc.
 
 # Requisitos 
 
