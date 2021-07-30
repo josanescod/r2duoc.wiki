@@ -10,9 +10,13 @@ Su principal función es acceder a los grupos de Telegram y Whatsapp de las asig
 
 Opcionalmente también, se puede acceder al plan de estudios, itinerarios, repositorios de materiales etc...
 
-# ¿Cómo funciona? 
+# Requisitos 
 
-Para poder consultar r2duoc hay que tener instalada la aplicación Telegram, y buscar el chatbot por su nombre el smartphone, la aplicación de escritorio, o mediante la web [r2duoc-web](https://github.com)
+Tener instalada la aplicación Telegram.
+
+# ¿Cómo funciona?
+
+Acceder a Telegram y buscar el chatbot por su nombre (r2duoc) desde el smartphone, la aplicación de escritorio, o mediante la web [r2duoc-web](https://github.com)
 
 Una vez seleccionado el chatbot, iniciar una conversación privada a base de comandos para solicitar la información.
 
