@@ -22,13 +22,13 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 
 # Listado de comandos y ejemplos
 
-- /itinerario o /it opciones: [ si | ti | c | is | ic | all ]
+- /itinerario o /it opciones: [ si | ti | c | is | ic | all ]. Muestra información sobre los itinerarios.
 
 ```
 /itinerario all
 /it si  
 ```
-- /asignatura o /a opciones:  [ nombre | ba | ob | opt | all ]
+- /asignatura o /a opciones:  [ nombre | ba | ob | opt | all ]. Muestra información sobre las asignaturas.
 
 ****Nota:**** para ver el nombre de las asignaturas que reconoce escribir /asignatura all y aparecerá el listado con el nombre y el código 
 
@@ -39,11 +39,18 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /a ago
 ```
 
-- /plan o /p 
+- /plan o /p Muestra el plan de estudios.
 
 ```
 /plan
 /p
+```
+
+- /clear o /c Borra las conversaciones con el chatbot.
+
+```
+/clear
+/c
 ```
 
 
