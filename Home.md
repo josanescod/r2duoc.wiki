@@ -22,6 +22,13 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 
 # Listado de comandos y ejemplos
 
+- /itinerario o /it opciones: [ si | ti | c | is | ic | all ]
+
+```
+/itinerario all
+/it si  
+```
+
 
 
 
