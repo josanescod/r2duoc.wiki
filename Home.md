@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de **R2duoc**
 
-# ¿Qué es r2duoc?
+# ¿Qué es R2duoc?
 
 Es un chatbot para Telegram programado con la libreria telegraf.js. 
 
