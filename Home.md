@@ -28,7 +28,7 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /itinerario all
 /it si  
 ```
-- /asignatura o /a opciones:  [ nombre | ba | ob | opt | all ]. Muestra información sobre las asignaturas.
+- /asignatura o /a opciones: [ nombre | ba | ob | opt | all ]. Muestra información sobre las asignaturas.
 
 ****Nota:**** para ver el nombre de las asignaturas que reconoce escribir /asignatura all y aparecerá el listado con el nombre y el código 
 
@@ -53,4 +53,10 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /c
 ```
 
+- /idioma o /id opciones: [ es | ca | en ]. Borra las conversaciones con el chatbot.
+
+```
+/idioma es
+/id ca
+```
 
