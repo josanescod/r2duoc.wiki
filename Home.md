@@ -29,6 +29,7 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /it si  
 ```
 - /asignatura o /a opciones:  [ nombre | ba | ob | opt | all ]
+
 ****Nota:**** para ver el nombre de las asignaturas que reconoce escribir /asignatura all y aparecerá el listado con el nombre y el código 
 
 ```
