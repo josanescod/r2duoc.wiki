@@ -39,5 +39,11 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /a ago
 ```
 
+- /plan o /p 
+
+```
+/plan
+/p
+```
 
 
