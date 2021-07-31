@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de **r2duoc**!
+# Bienvenido a la wiki de **R2duoc**
 
 # ¿Qué es r2duoc?
 
