@@ -60,3 +60,37 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /id ca
 ```
 
+- /telegram o /t opciones: [ nombre | all ]. Muestra los grupos de telegram.
+
+```
+/telegram all
+/t algebra
+```
+
+- /whatsapp o /w opciones: [ nombre | all ]. Muestra los grupos de whatsapp.
+
+```
+/whatsapp all
+/w logica algebra
+```
+
+- /mega o /m Enlace a MEGA con materiales de asignaturas.
+
+```
+/mega
+/m
+```
+
+- /discord o /d Enlace al discord.
+
+```
+/discord
+/d
+```
+
+- /github o /g Enlace al repositorio de github con materiales de asignaturas.
+
+```
+/github
+/g
+
