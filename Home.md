@@ -81,11 +81,11 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /m
 ```
 
-- /discord o /d Enlace al discord.
+- /wiki o /wi Enlace a la wiki de r2duoc .
 
 ```
-/discord
-/d
+/wiki
+/wi
 ```
 
 - /github o /g Enlace al repositorio de github con materiales de asignaturas.
