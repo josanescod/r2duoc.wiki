@@ -88,9 +88,4 @@ Una vez seleccionado el chatbot, iniciar una conversación privada a base de com
 /wi
 ```
 
-- /github o /g Enlace al repositorio de github con materiales de asignaturas.
-
-```
-/github
-/g
 
